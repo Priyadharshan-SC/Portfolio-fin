@@ -1,141 +1,38 @@
-# Priyadharshan S — MERN Stack Personal Portfolio
+# Priyadharshan Santhanam — Interactive Developer Portfolio
 
-Official personal portfolio of **Priyadharshan S**, Software Engineer & AI/ML Developer, architected as a production-ready **MERN Stack** (MongoDB, Express.js, React, Node.js) application.
-
-The portfolio preserves the original visual identity, layout hierarchy, and styling while upgrading the underlying technology to modern component-based React architecture and a dedicated Node/Express/MongoDB backend.
+An interactive retro-editorial developer portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **Framer Motion**, supported by an **Express + MongoDB** contact backend.
 
 ---
 
-## MERN Architecture Overview
+## Visual Direction
 
-```
-Portfolio-fin/
-├── client/                     # Frontend (React 18, Vite, Tailwind CSS)
-│   ├── public/                 # Static assets (profile image, resume PDF, tool icons)
-│   ├── src/
-│   │   ├── components/         # Modular React components
-│   │   │   ├── Header.jsx      # Navigation & active scroll tracking
-│   │   │   ├── Hero.jsx        # Personal brand & CTA buttons
-│   │   │   ├── About.jsx       # Academic background & orbiting skills
-│   │   │   ├── Education.jsx   # Degree & foundational schooling
-│   │   │   ├── Publications.jsx# Published CRC Press book chapter card
-│   │   │   ├── Projects.jsx    # Marquee banner & 6 featured projects
-│   │   │   ├── Experience.jsx  # Hackathons, internships, certifications
-│   │   │   ├── Skills.jsx      # Categorized competencies & tools grid
-│   │   │   ├── Contact.jsx     # Interactive contact form with MongoDB API
-│   │   │   └── Footer.jsx      # Quick navigation, social links, copyright
-│   │   ├── data/
-│   │   │   └── portfolioData.js# Verified single source of truth data
-│   │   ├── App.jsx             # Root layout & IntersectionObserver animations
-│   │   ├── main.jsx            # React root mount
-│   │   └── index.css           # Tailwind directives, custom cursor, animations
-│   ├── vite.config.js          # Vite config with /api reverse proxy
-│   └── package.json            # Client dependencies
-│
-├── server/                     # Backend (Node.js, Express, MongoDB/Mongoose)
-│   ├── config/
-│   │   └── db.js               # MongoDB connection with resilient fallback
-│   ├── models/
-│   │   ├── Message.js          # Mongoose schema for contact form inquiries
-│   │   ├── Project.js          # Schema for dynamic portfolio projects
-│   │   └── Publication.js      # Schema for scholarly publications
-│   ├── routes/
-│   │   ├── contactRoutes.js    # POST /api/contact & GET /api/contact
-│   │   └── portfolioRoutes.js  # GET /api/projects, /api/publications, /api/status
-│   ├── server.js               # Express application entry & static dist handler
-│   ├── .env.example            # Environment variables template
-│   └── package.json            # Server dependencies
-│
-├── package.json                # Root package with concurrently dev scripts
-└── README.md                   # Full documentation
-```
+- **Atmosphere:** Sky-blue daylight cloud backdrop (`#5AA6D2` → `#8DC8E7`), floating frosted metallic pill navigation, crisp white editorial poster cards, and Acid-Lime (`#BAFF2D`) bounding reticles and highlighters.
+- **Typography:** `Fraunces` / `Cormorant Garamond` (editorial display serif), `Plus Jakarta Sans` (UI body), `JetBrains Mono` (scanner telemetry & system labels), and interactive retro hardware letter tiles.
 
 ---
 
-## Technology Stack
+## Chapters & Interactive Experiences
 
-- **Frontend:** React 18, Vite, Tailwind CSS, PostCSS, Autoprefixer
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB via Mongoose ORM (with in-memory resilience when MongoDB is offline)
-- **Typography:** Google Fonts (`Inter` for UI, `Caveat` for signature)
-- **Tooling:** Concurrently, Vite Proxy
-
----
-
-## API Endpoints
-
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `POST` | `/api/contact` | Submits and stores a new visitor message in MongoDB |
-| `GET` | `/api/contact` | Retrieves all contact messages (chronological order) |
-| `GET` | `/api/projects` | Serves verified portfolio project cards |
-| `GET` | `/api/publications` | Serves peer-reviewed book chapter metadata |
-| `GET` | `/api/status` | Real-time backend and database connection status |
+1. **Chapter 01 — Introduction ([Hero.tsx](client/src/sections/Hero.tsx) + [RetroMonitorHero.tsx](client/src/components/RetroMonitorHero.tsx)):** Kinetic typewriter status pill, assembled hardware letter typography (`Build.`), acid-lime highlighted intro, flanking floating pages (`Idea 97%` / `Draft v12 96%`), and centerpiece retro CRT monitor framing Priyadharshan's portrait with live scan reticle.
+2. **Chapter 02 — Identity / About ([About.tsx](client/src/sections/About.tsx)):** Interactive identity scanner revealing verified academic details, engineering interests, and personal philosophy.
+3. **Chapter 03 — Technical Universe ([Skills.tsx](client/src/sections/Skills.tsx)):** Six pull-out wooden/brass workspace drawers paired with a live technology specification inspector.
+4. **Chapter 04 — Project Stories ([Projects.tsx](client/src/sections/Projects.tsx) + [ProjectStoryModal.tsx](client/src/components/ProjectStoryModal.tsx)):** Segmented project poster showcase (*OptiInspect AI*, *TN HealthBridge*, *TourEzy*, *RoadIntel*) opening into full chaptered case studies.
+5. **Chapter 05 — Engineering Journey ([Experience.tsx](client/src/sections/Experience.tsx)):** *"The MAKING OF experiences"* clickable hardware letters + 3D angled book cover shelf opening into a two-page flip book.
+6. **Chapter 06 — Achievements ([Achievements.tsx](client/src/sections/Achievements.tsx)):** Filterable archive of CRC Press research, NPTEL credential, hackathons, and editable certification placeholders.
+7. **Chapter 07 — Coding Identity ([CodingProfiles.tsx](client/src/sections/CodingProfiles.tsx)):** Live public GitHub REST API telemetry alongside editable competitive coding cards.
+8. **Chapter 08 — Contact ([Contact.tsx](client/src/sections/Contact.tsx)):** Validated form wired to `/api/contact` (with automatic `mailto:` fallback) and clickable closing hardware switchboard (`"Dream. Code. Innovate."`).
 
 ---
 
-## Getting Started
+## Local Development
 
-### Prerequisites
-- Node.js (v18+ or v20+)
-- npm (v9+)
-- MongoDB (Optional: local MongoDB daemon on port 27017, or MongoDB Atlas connection URI)
-
-### 1. Installation
-Install all root, server, and client dependencies with one command:
 ```bash
+# Install dependencies
 npm run install:all
-```
-*(Or individually: `npm install`, `cd server && npm install`, `cd client && npm install`)*
 
-### 2. Environment Configuration
-Copy the template in `server/` to configure your MongoDB connection:
-```bash
-cp server/.env.example server/.env
-```
-Default configuration:
-```env
-PORT=5000
-MONGODB_URI=mongodb://127.0.0.1:27017/portfolio
-NODE_ENV=development
-```
-*Note: If no local or remote MongoDB instance is reachable, the server automatically operates in resilient mode so all API requests continue without interruption.*
-
-### 3. Running in Development Mode
-Run both the Express backend (`http://localhost:5000`) and the Vite React frontend (`http://localhost:5173`) concurrently:
-```bash
+# Start frontend (:5173) and backend (:5000) concurrently
 npm run dev
-```
 
-### 4. Building for Production
-Compile the client into optimized static assets (`client/dist`):
-```bash
+# Type-check & build production bundle
 npm run build
 ```
-
-### 5. Running the Production Server
-Start the unified Express server serving both the backend API and the compiled React production frontend:
-```bash
-NODE_ENV=production npm start
-```
-Open `http://localhost:5000` in your browser.
-
----
-
-## Verified Portfolio Highlights
-
-- **Scholarly Publication:** Published Book Chapter in CRC Press (*Advancing cancer diagnosis: A machine learning approach for early detection and improved outcomes*, DOI: [10.1201/9781003685876-2](https://doi.org/10.1201/9781003685876-2)).
-- **Featured Projects:**
-  - **OptiInspect AI:** Industrial Visual Defect Inspection System ([GitHub](https://github.com/Priyadharshan-SC/final)).
-  - **TN HealthBridge:** Uncertainty-Aware Healthcare Interoperability Framework ([GitHub](https://github.com/Priyadharshan-SC/TN-HEALTHBRIDGE)).
-  - **RecoverAI:** Autonomous Revenue Recovery Agent ([GitHub](https://github.com/Priyadharshan-SC/RecoverAI)).
-  - **Cancer Prediction Model:** XGBoost classification & SHAP interpretability ([GitHub](https://github.com/Priyadharshan-SC/Cancer-prediction)).
-  - **Weed Detection Pipeline:** Deep learning agricultural computer vision ([GitHub](https://github.com/Priyadharshan-SC/weed-detection)).
-  - **AI-Based Battery Management:** Lithium-Ion SOH research & capacity degradation audit.
-- **Milestones:** CODIENYCH 1.0 (24-Hour Hackathon), Razorpay AI Buildathon 2026, Infosys Springboard Internship, and NPTEL Elite Certification.
-
----
-
-## License & Copyright
-
-&copy; 2026 Priyadharshan S. All Rights Reserved.

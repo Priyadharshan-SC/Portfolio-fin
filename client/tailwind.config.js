@@ -7,19 +7,23 @@ export default {
   theme: {
     extend: {
       colors: {
-        'elephant-grey': '#3D4852',
+        skycanvas: '#70B6DC',
+        skydeep: '#539EC8',
+        skylight: '#9CD2EE',
+        acid: '#BAFF2D',
+        ink: '#15171C',
+        slateink: '#4A515B',
+        paperwhite: '#FFFFFF',
+        creamdrawer: '#F2E5CF',
+        wood: '#B89167',
+        wooddark: '#8C6743',
       },
-      animation: {
-        marquee: 'marquee 40s linear infinite',
-      },
-      keyframes: {
-        marquee: {
-          '0%': { transform: 'translateX(0%)' },
-          '100%': { transform: 'translateX(-50%)' },
-        },
+      fontFamily: {
+        serif: ['Fraunces', '"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
       },
     },
   },
   plugins: [],
-}
-
+};

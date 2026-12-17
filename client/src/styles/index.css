@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background-color: #6ab5df;
+  color: #15171c;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 16px;
+}
+
+body {
+  background: transparent;
+  color: #15171c;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+/* Explicit high-contrast colors independent of Tailwind config cache */
+.acid-tape {
+  background-color: #baff2d;
+  color: #15171c;
+}
+
+.acid-dot {
+  background-color: #baff2d;
+  box-shadow: 0 0 10px rgba(186, 255, 45, 0.9);
+}
+
+/* Floating metallic frosted pill navbar matching reference */
+.metallic-pill {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(226, 232, 238, 0.86) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -2px 5px rgba(15, 23, 42, 0.08),
+    0 12px 32px rgba(4, 17, 31, 0.16);
+}
+
+/* Subtle CRT scanline overlay */
+.crt-scanlines {
+  background: repeating-linear-gradient(to bottom,
+      rgba(255, 255, 255, 0.04) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      rgba(0, 0, 0, 0.16) 2px,
+      rgba(0, 0, 0, 0.16) 3px);
+}
+
+/* Tactile 3D Apothecary Wood & Hardware Surfaces */
+.wood-grain-walnut {
+  background-color: #6b4528;
+  background-image:
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 224, 185, 0.04) 0px,
+      rgba(255, 224, 185, 0.04) 2px,
+      rgba(28, 16, 8, 0.14) 2px,
+      rgba(28, 16, 8, 0.14) 7px
+    ),
+    linear-gradient(180deg, #8b5c37 0%, #613d21 58%, #472b16 100%);
+}
+
+.wood-cornice-top {
+  background-color: #9e6f45;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 232, 198, 0.07) 0px,
+      rgba(255, 232, 198, 0.07) 3px,
+      rgba(38, 22, 10, 0.1) 3px,
+      rgba(38, 22, 10, 0.1) 11px
+    ),
+    linear-gradient(180deg, #c69666 0%, #9b6b41 65%, #734b2a 100%);
+}
+
+.drawer-wood {
+  background-color: #b88758;
+  background-image:
+    repeating-linear-gradient(
+      2deg,
+      rgba(255, 238, 210, 0.07) 0px,
+      rgba(255, 238, 210, 0.07) 1px,
+      rgba(48, 27, 12, 0.12) 1px,
+      rgba(48, 27, 12, 0.12) 6px
+    ),
+    linear-gradient(180deg, #cfa172 0%, #b17f4f 52%, #895c34 100%);
+  border: 1px solid #4e3119;
+  border-top-color: #edd0ab;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 245, 226, 0.55),
+    inset 0 -3px 0 rgba(54, 31, 13, 0.65),
+    0 8px 18px rgba(16, 12, 8, 0.38);
+}
+
+.brass-plate {
+  background: linear-gradient(180deg, #fff3d6 0%, #e5cb96 55%, #c7a461 100%);
+  border: 1px solid #785a2e;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2px 5px rgba(20, 14, 8, 0.25);
+}
+
+.brass-cup-handle {
+  background: linear-gradient(180deg, #fcebc2 0%, #cfab68 48%, #8f6b32 100%);
+  border: 1px solid #5c421a;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 250, 235, 0.9),
+    inset 0 -2px 3px rgba(61, 41, 14, 0.55),
+    0 5px 8px rgba(18, 12, 7, 0.55);
+}
+
+.tray-recess {
+  background-color: #ede2cf;
+  background-image:
+    linear-gradient(rgba(110, 82, 52, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110, 82, 52, 0.09) 1px, transparent 1px);
+  background-size: 16px 16px;
+  box-shadow:
+    inset 0 10px 22px rgba(28, 18, 10, 0.34),
+    inset 0 -4px 10px rgba(28, 18, 10, 0.16);
+}
+
+.keycap-3d {
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.92),
+    0 5px 0 #b8ac96,
+    0 8px 14px rgba(21, 23, 28, 0.22);
+}
+
+.keycap-3d-active {
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.2),
+    0 5px 0 #08090b,
+    0 10px 20px rgba(21, 23, 28, 0.42);
+}
+
+.cabinet-perspective {
+  perspective: 1800px;
+}
+
+/* Subtle archival zine print grain */
+.zine-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.book-paper-texture {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(0, 0, 0, 0.16) 1px, transparent 1px);
+  background-size: 9px 9px;
+  background-position: 0 0, 4px 4px;
+}
+
+.shelf-perspective {
+  perspective: 1600px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
