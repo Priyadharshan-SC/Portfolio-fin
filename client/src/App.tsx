@@ -10,6 +10,7 @@ import { Experience } from './sections/Experience';
 import { CodingProfiles } from './sections/CodingProfiles';
 import { Contact } from './sections/Contact';
 import { useScrollSection } from './hooks/useScrollSection';
+import { useGsapScrollAnimations } from './hooks/useGsapScrollAnimations';
 
 const SECTION_IDS = [
   'home',
@@ -23,6 +24,7 @@ const SECTION_IDS = [
 
 export default function App() {
   const activeSection = useScrollSection(SECTION_IDS);
+  useGsapScrollAnimations();
 
   return (
     <MotionConfig reducedMotion="user">

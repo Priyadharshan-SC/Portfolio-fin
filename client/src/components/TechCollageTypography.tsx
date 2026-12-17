@@ -31,7 +31,7 @@ export const HardwareWord: React.FC<HardwareWordProps> = ({
 
   const dims =
     size === 'hero'
-      ? 'w-14 h-16 sm:w-16 sm:h-20 lg:w-20 lg:h-24 text-3xl sm:text-5xl lg:text-6xl'
+      ? 'build-card'
       : size === 'footer'
         ? 'w-12 h-14 sm:w-16 sm:h-20 text-2xl sm:text-4xl'
         : 'w-10 h-12 sm:w-14 sm:h-16 lg:w-16 lg:h-20 text-2xl sm:text-4xl lg:text-5xl';

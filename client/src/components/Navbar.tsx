@@ -23,7 +23,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
   return (
     <>
       {/* Exact Reference Centered Metallic Frosted Pill Navbar */}
-      <header className="fixed top-4 sm:top-5 left-0 right-0 z-50 px-4">
+      <header className="fixed top-4 sm:top-[22px] left-0 right-0 z-50 px-4">
         <div className="max-w-[860px] mx-auto relative">
           <nav
             aria-label="Primary Navigation"
@@ -40,7 +40,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             </a>
 
             {/* Right Clean Minimal Links + Integrated Chapter Switcher */}
-            <div className="hidden md:flex items-center gap-5 text-sm font-medium text-[#15171C] shrink-0">
+            <div className="hidden lg:flex items-center gap-5 text-sm font-medium text-[#15171C] shrink-0">
               <a
                 href={`mailto:${profile.email}`}
                 className="hover:text-[#357da8] transition-colors"
@@ -81,7 +81,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
               onClick={() => setChaptersOpen(!chaptersOpen)}
               aria-label="Open chapter navigation"
               aria-expanded={chaptersOpen}
-              className="md:hidden w-9 h-9 rounded-full bg-white/80 border border-white flex items-center justify-center text-[#15171C]"
+              className="lg:hidden size-11 rounded-full bg-white/80 border border-white flex items-center justify-center text-[#15171C]"
             >
               {chaptersOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
             </button>
@@ -94,9 +94,9 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                 initial={{ opacity: 0, y: -8 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
-                className="mt-2 rounded-2xl metallic-pill p-4 shadow-2xl"
+                className="max-h-[70dvh] overflow-y-auto mt-2 rounded-2xl metallic-pill p-4 shadow-2xl"
               >
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3 md:mb-0">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3 lg:mb-0">
                   {chapterLinks.map((item) => (
                     <a
                       key={item.id}
@@ -112,7 +112,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                     </a>
                   ))}
                 </div>
-                <div className="md:hidden flex flex-wrap items-center justify-center gap-4 pt-2 border-t border-black/10 text-xs font-medium text-[#15171C]">
+                <div className="lg:hidden flex flex-wrap items-center justify-center gap-x-4 pt-2 border-t border-black/10 text-xs font-medium text-[#15171C]">
                   <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
                     Resume
                   </a>

@@ -35,8 +35,8 @@ export const profile = {
     {
       code: '02 // EDUCATION',
       label: 'Academic Track',
-      value: 'B.E. Computer Science & Engineering (AI & ML)',
-      detail: 'KPR Institute of Engineering and Technology, Coimbatore (2024–2028)',
+      value: 'B.E. CSE (AI & ML) — CGPA 8.62 / 10',
+      detail: 'KPR Institute of Engineering & Technology (Sept 2024 – Apr 2028) • No Active Backlogs • XII: 92.8%',
       unlockAt: 35,
     },
     {
